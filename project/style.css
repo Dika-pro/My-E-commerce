@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+}
+
+.header-title {
+  font-size: 1rem;
+  font-family: "tinos";
+  position: absolute;
+  text-align: left;
+  top: 20px;
+  left: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  padding: 20px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  float: left;
+}
+
+.navbar a:hover {
+  transition: all 0.3s ease-in-out;
+  color: rgb(255, 255, 255);
+}
+
+.navbar {
+  background-color: rgb(65, 163, 174);
+  display: flex;
+  justify-content: end;
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.head-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  background-color: rgb(54, 120, 196);
+}
+
+#header {
+  padding-top: 70px;
+}
+#main {
+  margin-top: 30px;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px;
+}
+
+.card-product {
+  display: grid;
+  width: fit-content;
+  gap: 10px;
+  background-color: gray;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.card-product:hover {
+  transition: all 0.3s ease-in-out;
+  transform: translateY(-10px);
+  box-shadow: 5px 5px 20px black;
+}
+.content {
+}
+
+.btn {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.review img {
+  width: 100px;
+}
+
+.button {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.btn {
+  border-radius: 5px;
+  box-shadow: 5px 5px 20px;
+}
+.btn:hover {
+  transition: all 0.3s ease-in-out;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+}
